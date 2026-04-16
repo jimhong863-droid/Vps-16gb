@@ -1,1 +1,13 @@
-
+{
+  "name": "VPS 16GB Auto",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "hostRequirements": {
+    "memory": "16gb"
+  },
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "sudo apt update && sudo apt install -y tmate && echo 'root:PatrickGanteng123' | sudo chpasswd && tmate -F",
+  "remoteUser": "root",
+  "forwardPorts": [80, 443, 8080]
+}
